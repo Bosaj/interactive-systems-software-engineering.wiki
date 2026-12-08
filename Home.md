@@ -4,6 +4,8 @@
 [![Institution: ENIAD Berkane](https://img.shields.io/badge/Institution-ENIAD%20Berkane-FF6B00?style=flat-square)](https://github.com/Bosaj/eniad-software-engineering-ihm)
 [![Project Board](https://img.shields.io/badge/Project_Board-Project_36-blue?style=flat-square&logo=github)](https://github.com/users/Bosaj/projects/36)
 
+**Live showcase:** <https://bosaj.github.io/interactive-systems-software-engineering/> (README and notebooks rendered on GitHub Pages)
+
 Welcome to the official technical documentation and laboratory guide for **ENIAD Software Engineering & Interactive Systems (Semestre 6)**.
 
 ---
